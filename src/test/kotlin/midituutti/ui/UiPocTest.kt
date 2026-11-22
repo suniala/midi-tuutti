@@ -31,6 +31,8 @@ class UiPocTest : ApplicationTest() {
         stage.title = "Midi-Tuutti"
         stage.scene = scene
         scene.stylesheets.add(Style.cssUrl)
+        // test-only font pinning, see test-style.css
+        scene.stylesheets.add(javaClass.getResource("test-style.css")!!.toExternalForm())
 
         // pin the window size so the snapshot dimensions are deterministic (headless Monocle
         // has no window decorations, so the scene stays exactly 704x440)

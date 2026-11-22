@@ -1,0 +1,8 @@
+/* Test-only: pin the root font to the bundled DejaVu Sans Mono Bold (loaded via Font.loadFont
+   in Style.kt) so text rendering never falls back to system fonts via fontconfig. Without this,
+   controls that don't set -fx-font-family use the OS default font, which differs between
+   machines and makes pixel-perfect screenshots unstable. */
+.root {
+    -fx-font-family: "DejaVu Sans Mono";
+    -fx-font-weight: bold;
+}
